@@ -448,6 +448,12 @@ export default defineConfig({
               ]
             },
             {
+              text: 'AI Assistant',
+              items: [
+                { text: 'Report Assistant', link: '/en/radiologists/ai-assistant/report-ai-assistant' }
+              ]
+            },
+            {
               text: 'PACS Server',
               items: [
                 { text: 'PACS Settings', link: '/en/radiologists/pacs/pacs-settings' },
